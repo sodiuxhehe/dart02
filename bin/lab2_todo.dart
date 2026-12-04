@@ -1,5 +1,11 @@
-import 'package:lab2_todo/lab2_todo.dart' as lab2_todo;
+import 'package:lab2_todo/todo.dart';
 
-void main(List<String> arguments) {
-  print('Hello world: ${lab2_todo.calculate()}!');
+void main() {
+  Todo task1 = Todo(title: 'Купить продукты');
+  Todo task2 = Todo(title: 'Сделать зарядку');
+
+  task2.complete();
+
+  print(task1);
+  print(task2);
 }
